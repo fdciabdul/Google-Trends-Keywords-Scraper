@@ -1,276 +1,219 @@
 {
-  "lastUpdate": "2026-12-10 05:21:21",
+  "lastUpdate": "2026-12-10 21:09:03",
   "data": [
+    {
+      "title": "supermercado",
+      "trafficCount": "200+",
+      "pubDate": "Thu, 10 Dec 2026 12:30:00 -0800",
+      "picture": "",
+      "pictureSource": "",
+      "relatedSearch": [],
+      "link": "https://imtaqin.id/"
+    },
+    {
+      "title": "puerto nuevo",
+      "trafficCount": "100+",
+      "pubDate": "Thu, 10 Dec 2026 11:50:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTF8zjDDYc7qjFxI9SaMuT5Su9Bz9NXmEYLK948vycH-Z6IKB1L069JijRcdTU",
+      "pictureSource": "El Nuevo Día",
+      "relatedSearch": [
+        {
+          "title": "Tribunal ordena detener construcción de valla publicitaria en Puerto Nuevo",
+          "snippet": "",
+          "url": "https://www.elnuevodia.com/noticias/locales/notas/tribunal-ordena-detener-construccion-de-valla-publicitaria-en-puerto-nuevo/",
+          "source": "El Nuevo Día"
+        },
+        {
+          "title": "Tribunal revoca permisos de billboard digital en Puerto Nuevo",
+          "snippet": "",
+          "url": "https://noticel.com/ultima-hora/20261210/tribunal-revoca-permisos-de-billboard-digital-en-puerto-nuevo/",
+          "source": "NotiCel"
+        },
+        {
+          "title": "Roban casi $30,000 en prendas de una residencia en San Juan",
+          "snippet": "",
+          "url": "https://www.elnuevodia.com/noticias/seguridad/notas/roban-casi-30000-en-prendas-de-una-residencia-en-san-juan/",
+          "source": "El Nuevo Día"
+        }
+      ],
+      "link": "https://imtaqin.id/"
+    },
+    {
+      "title": "peaje",
+      "trafficCount": "500+",
+      "pubDate": "Thu, 10 Dec 2026 10:30:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTsomj7pS_SHkzLupdv4FusNyMzd24FDcHnwEgx7A7ljFaHMs4RjbKbnVaUt6U",
+      "pictureSource": "Primera Hora",
+      "relatedSearch": [
+        {
+          "title": "Estos son los aumentos en los peajes a partir del 1 de enero",
+          "snippet": "",
+          "url": "https://www.primerahora.com/noticias/gobierno-politica/notas/estos-son-los-aumentos-en-los-peajes-a-partir-del-1-de-enero/",
+          "source": "Primera Hora"
+        },
+        {
+          "title": "Metropistas anuncia aumento en diez peajes",
+          "snippet": "",
+          "url": "https://www.notiuno.com/noticias/economia/metropistas-anuncia-aumento-en-diez-peajes/article_15c45f7a-59b9-4c47-b990-2d179eeca8a1.html",
+          "source": "NotiUno.com"
+        },
+        {
+          "title": "Gobierno hace importante anuncio sobre AutoExpreso",
+          "snippet": "",
+          "url": "https://www.elnuevodia.com/noticias/locales/videos/gobierno-hace-importante-anuncio-sobre-autoexpreso-294993/",
+          "source": "El Nuevo Día"
+        }
+      ],
+      "link": "https://imtaqin.id/"
+    },
+    {
+      "title": "secretario",
+      "trafficCount": "200+",
+      "pubDate": "Thu, 10 Dec 2026 08:10:00 -0800",
+      "picture": "",
+      "pictureSource": "",
+      "relatedSearch": [],
+      "link": "https://imtaqin.id/"
+    },
+    {
+      "title": "fraude",
+      "trafficCount": "500+",
+      "pubDate": "Thu, 10 Dec 2026 07:40:00 -0800",
+      "picture": "",
+      "pictureSource": "",
+      "relatedSearch": [],
+      "link": "https://imtaqin.id/"
+    },
+    {
+      "title": "estafa",
+      "trafficCount": "1000+",
+      "pubDate": "Thu, 10 Dec 2026 04:40:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnccc0FKGMmQtEPajDJaEogOgsOoYMnCazuJCzfK1Im-cyE-ytx7dsplCmjgc",
+      "pictureSource": "El Nuevo Día",
+      "relatedSearch": [
+        {
+          "title": "Mujer pierde casi $2,000 en estafa telefónica relacionada con ATH Móvil en Cidra",
+          "snippet": "",
+          "url": "https://www.elnuevodia.com/noticias/seguridad/notas/mujer-pierde-casi-2000-en-estafa-telefonica-relacionada-con-ath-movil-en-cidra/",
+          "source": "El Nuevo Día"
+        },
+        {
+          "title": "Estafan a mujer y le sacan casi $2,000 de ATH Móvil",
+          "snippet": "",
+          "url": "https://www.primerahora.com/noticias/policia-tribunales/notas/estafan-a-mujer-y-le-sacan-casi-2000-de-ath-movil/",
+          "source": "Primera Hora"
+        },
+        {
+          "title": "Mujer pierde casi $2,000 en fraude mediante ATH Móvil en Cidra",
+          "snippet": "",
+          "url": "https://www.metro.pr/noticias/2026/12/10/mujer-pierde-casi-2000-en-fraude-mediante-ath-movil-en-cidra/",
+          "source": "Metro Puerto Rico"
+        }
+      ],
+      "link": "https://imtaqin.id/"
+    },
+    {
+      "title": "lotería",
+      "trafficCount": "2000+",
+      "pubDate": "Thu, 10 Dec 2026 04:10:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzYiFFywkjm7lv1r9Vmx3Uw_BsU9L3eWRqk--LUCM8MXQxjw2SZyW1p-v131k",
+      "pictureSource": "Mundo Deportivo",
+      "relatedSearch": [
+        {
+          "title": "Lotería Nacional jueves, en directo hoy: comprobar números y premios del sorteo del 10 de diciembre",
+          "snippet": "",
+          "url": "https://www.mundodeportivo.com/loteria-nacional/20261210/1004260274/loteria-nacional-jueves-directo-hoy-comprobar-numeros-premios-sorteo-10-diciembre-smd.html",
+          "source": "Mundo Deportivo"
+        },
+        {
+          "title": "l primer premio de la Lotería Nacional cae en Burriana",
+          "snippet": "",
+          "url": "https://www.castelloninformacion.com/el-primer-premio-de-la-loteria-nacional-deja-parte-de-su-lluvia-de-euros-en-burriana/",
+          "source": "Castellon Información"
+        },
+        {
+          "title": "Sorteos hoy, jueves 10 de diciembre: Lotería Nacional, Bonoloto, La Primitiva, EuroDreams y Cupón Diario",
+          "snippet": "",
+          "url": "https://www.democrata.es/sorteos/sorteos-hoy-jueves-10-diciembre-loteria-nacional-bonoloto-primitiva-eurodreams-once/",
+          "source": "Demócrata"
+        }
+      ],
+      "link": "https://imtaqin.id/"
+    },
+    {
+      "title": "powerball",
+      "trafficCount": "1000+",
+      "pubDate": "Thu, 10 Dec 2026 00:20:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSadosJDBzN2DazhucNBxfFR3A9tT1hIKgtrUsMxzxjStqBPiGkeOAsa0UZlMk",
+      "pictureSource": "Washington Times",
+      "relatedSearch": [
+        {
+          "title": "Ticket sold in Oregon hits for $128 million Powerball jackpot",
+          "snippet": "",
+          "url": "https://www.washingtontimes.com/news/2026/dec/10/ticket-sold-oregon-hits-128-million-powerball-jackpot/",
+          "source": "Washington Times"
+        },
+        {
+          "title": "A Publix sold a lottery winner. Was it for the $126 million Powerball jackpot?",
+          "snippet": "",
+          "url": "https://www.miamiherald.com/news/lottery/article318487455.html",
+          "source": "Miami Herald"
+        },
+        {
+          "title": "VOTE: Do you think there are enough resources for crime victims?",
+          "snippet": "",
+          "url": "https://nbc16.com/news/local/vote-do-you-think-there-are-enough-resources-for-crime-victims",
+          "source": "KMTR"
+        }
+      ],
+      "link": "https://imtaqin.id/"
+    },
+    {
+      "title": "vevo",
+      "trafficCount": "100+",
+      "pubDate": "Thu, 10 Dec 2026 00:00:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTG_uZfaE7wCa82oUya_D00jDJQk6295YpCQlrgAWHBy0ObKeGgZjqvZ5Is8wU",
+      "pictureSource": "Music Business Worldwide",
+      "relatedSearch": [
+        {
+          "title": "Vevo shock: Video service to shut down in early 2027",
+          "snippet": "",
+          "url": "https://www.musicbusinessworldwide.com/vevo-shock-video-service-to-shut-down-in-early-2027/",
+          "source": "Music Business Worldwide"
+        },
+        {
+          "title": "Vevo, Known for Its YouTube Watermark, Shuts Down. Here's Why It Existed",
+          "snippet": "",
+          "url": "https://gizmodo.com/now-that-its-shutting-down-what-was-vevo-again-2000850564",
+          "source": "Gizmodo"
+        },
+        {
+          "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+          "snippet": "",
+          "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+          "source": "Rolling Stone"
+        }
+      ],
+      "link": "https://imtaqin.id/"
+    },
     {
       "title": "laura bozzo",
       "trafficCount": "100+",
       "pubDate": "Wed, 9 Dec 2026 18:40:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBSrkmE_ogGRQ5wyCKtsLMtmzKvls_veoM6oxjZd5J7W9PFhNT0Mq-vbHdmLU",
-      "pictureSource": "TVNotas",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTiMeX7cXx4m2d3c2WsLy-98BmDgosF-RlEsAQUlS2hEbKMWd0e4Ld08F-f9ss",
+      "pictureSource": "MILENIO",
       "relatedSearch": [
+        {
+          "title": "\"Murió hace dos semanas\": Poncho de Nigris hace BROMA a Doña Lety en La Mansión VIP 2 al asegurar la muerte de",
+          "snippet": "",
+          "url": "https://www.milenio.com/espectaculos/famosos/poncho-de-nigris-dice-laura-bozzo-murio-dona-lety-broma",
+          "source": "MILENIO"
+        },
         {
           "title": "\"Laura Bozzo ya se murió\", dice Poncho de Nigris; esto reveló a su mamá, Doña Alegría, ¿la peruana falleció?",
           "snippet": "",
           "url": "https://www.tvnotas.com.mx/espectaculos-mexico/laura-bozzo-ya-se-murio-dice-poncho-de-nigris-esto-revelo-a-su-mama-dona-alegria-la-peruana-fallecio",
           "source": "TVNotas"
-        },
-        {
-          "title": "¿Laura Bozzo murió? Qué se sabe de su salud y los rumores de 2026",
-          "snippet": "",
-          "url": "https://www.televicentro.com/laura-bozzo-murio-que-se-sabe-de-su-salud-y-los-rumores-de-2026-12-09",
-          "source": "Televicentro"
-        }
-      ],
-      "link": "https://imtaqin.id/"
-    },
-    {
-      "title": "fbi",
-      "trafficCount": "100+",
-      "pubDate": "Wed, 9 Dec 2026 16:40:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnrrkOjbdWpvLAI1oRfgTn5xLcT0rPrHUPgNt5Z6AVfsfoZoG-52F5yGUQlE4",
-      "pictureSource": "Axios",
-      "relatedSearch": [
-        {
-          "title": "Scoop: FBI director Kash Patel makes an unusual visit to Moscow",
-          "snippet": "",
-          "url": "https://www.axios.com/2026/12/09/fbi-director-patel-visits-moscow",
-          "source": "Axios"
-        },
-        {
-          "title": "Kash Patel made an unannounced visit to Russia, sources say, in a rare trip for an FBI director",
-          "snippet": "",
-          "url": "https://www.cnn.com/2026/12/09/politics/kash-patel-russia-visit",
-          "source": "CNN"
-        },
-        {
-          "title": "Kash Patel, Pete Hegseth and Trump’s Ambitions To Please Putin",
-          "snippet": "",
-          "url": "https://www.yahoo.com/news/politics/articles/kash-patel-pete-hegseth-trump-225544103.html",
-          "source": "Yahoo"
-        }
-      ],
-      "link": "https://imtaqin.id/"
-    },
-    {
-      "title": "airbus",
-      "trafficCount": "200+",
-      "pubDate": "Wed, 9 Dec 2026 15:20:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqOFsKJNWAOEnRMeZ_QAogPQEHD4b4zzlnakI8AvMrcwx1Mmao4LlX6AsuZ4Q",
-      "pictureSource": "Transport Accident Investigation Commission (TAIC)",
-      "relatedSearch": [
-        {
-          "title": "Identify and replace Airbus fire switches at risk of causing uncommanded engine shutdown, TAIC urges",
-          "snippet": "",
-          "url": "https://taic.org.nz/news/identify-and-replace-airbus-fire-switches-risk-causing-uncommanded-engine-shutdown-taic-urges",
-          "source": "Transport Accident Investigation Commission (TAIC)"
-        },
-        {
-          "title": "Faulty switch on some Airbus planes raises questions for Charlotte travelers",
-          "snippet": "",
-          "url": "https://www.wsoctv.com/news/faulty-switch-some-airbus-planes-raises-questions-charlotte-travelers/6bac0e20-67f4-4996-8044-7b68bd7efe62/",
-          "source": "WSOC TV"
-        },
-        {
-          "title": "Airbus has been urged to replace fire switches that could cause engines to shut down",
-          "snippet": "",
-          "url": "https://en.oninvest.com/article/airbus-has-been-urged-to-replace-fire-switches-that-could-cause-engines-to-shut-down",
-          "source": "Oninvest"
-        }
-      ],
-      "link": "https://imtaqin.id/"
-    },
-    {
-      "title": "malik beasley",
-      "trafficCount": "200+",
-      "pubDate": "Wed, 9 Dec 2026 15:10:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5kH6o-9bFrXntwW77Q7W-5xcPyd0Swgi7206Go0B1eB4vRmBV6HOtlh7nXmY",
-      "pictureSource": "ESPN",
-      "relatedSearch": [
-        {
-          "title": "Ex-NBA player Malik Beasley pleads guilty to altering play to aid gamblers",
-          "snippet": "",
-          "url": "https://www.espn.com/nba/story/_/id/50734635/malik-beasley-pleads-guilty-altering-play-help-gamblers",
-          "source": "ESPN"
-        },
-        {
-          "title": "Licensable picture: Former National Basketball Association player Malik Beasley departs at Brooklyn Federal Court",
-          "snippet": "",
-          "url": "https://www.reutersconnect.com/item/former-national-basketball-association-player-malik-beasley-departs-at-brooklyn-federal-court/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMks0UEFXUU5JMw",
-          "source": "Reuters Connect"
-        },
-        {
-          "title": "Pablo Torre Revisits Malik Beasley's Bribery Case Amid Awkward Attempt to Pay Federal Prosecutor's Lunch Bill",
-          "snippet": "",
-          "url": "https://www.essentiallysports.com/nba-active-basketball-news-pablo-torre-revisits-malik-beasley-s-bribery-case-amid-awkward-attempt-to-pay-federal-prosecutors-lunch-bill/",
-          "source": "EssentiallySports"
-        }
-      ],
-      "link": "https://imtaqin.id/"
-    },
-    {
-      "title": "gobierno",
-      "trafficCount": "2000+",
-      "pubDate": "Wed, 9 Dec 2026 13:50:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCAauNLvYcjrzLMdrfXROZ8W_9iXTmsh_2zo_N__z17PrmLBxlfKwOLyfU0Ao",
-      "pictureSource": "CNN en Español",
-      "relatedSearch": [
-        {
-          "title": "La amenaza de Trump al Congreso sobre Ucrania tiene fallas prácticas. Pero lo que más daño causará es el mensaje",
-          "snippet": "",
-          "url": "https://cnnespanol.cnn.com/2026/12/08/mundo/amenaza-trump-congreso-ucrania-mensaje-trax",
-          "source": "CNN en Español"
-        },
-        {
-          "title": "Cámara baja aprueba su resolución que evitaría un cierre parcial del gobierno federal, sin incluir la extensión de Medicaid",
-          "snippet": "",
-          "url": "https://www.elnuevodia.com/corresponsalias/washington-dc/notas/senado-federal-propone-extender-por-tres-meses-asignaciones-de-medicaid-de-2027-para-puerto-rico/",
-          "source": "El Nuevo Día"
-        },
-        {
-          "title": "Cámara de Representantes aprueba proyecto de financiamiento gubernamental a corto plazo",
-          "snippet": "",
-          "url": "https://www.primerahora.com/noticias/estados-unidos/notas/camara-de-representantes-aprueba-proyecto-de-financiamiento-gubernamental-a-corto-plazo/",
-          "source": "Primera Hora"
-        }
-      ],
-      "link": "https://imtaqin.id/"
-    },
-    {
-      "title": "psv - atlético madrid",
-      "trafficCount": "100+",
-      "pubDate": "Wed, 9 Dec 2026 13:10:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTIMdjMYaq2pGXZw5G7kBGrH5eI7PARWwIb28E-V0NCRxUNyqFFyQEd1fIdfbU",
-      "pictureSource": "Tu Futbolero",
-      "relatedSearch": [
-        {
-          "title": "PSV Eindhoven 1-1 Atlético Madrid: goals from Grimaldo and Pepi",
-          "snippet": "",
-          "url": "https://www.tufutbolero.com/en/news/psv-eindhoven-1-1-atletico-madrid-goals-from-grimaldo-and-0b6004",
-          "source": "Tu Futbolero"
-        },
-        {
-          "title": "Licensable picture: UEFA Champions League - PSV Eindhoven v Atletico Madrid",
-          "snippet": "",
-          "url": "https://www.reutersconnect.com/item/uefa-champions-league-psv-eindhoven-v-atletico-madrid/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQzkxTlZOR0w",
-          "source": "Reuters Connect"
-        },
-        {
-          "title": "Simeone Pleased With His Atlético in the Champions League",
-          "snippet": "",
-          "url": "https://www.beinsports.com/en-us/soccer/uefa-champions-league/articles/simeone-pleased-with-his-atl%C3%A9tico-2026-12-10",
-          "source": "beIN SPORTS"
-        }
-      ],
-      "link": "https://imtaqin.id/"
-    },
-    {
-      "title": "uefa champions league",
-      "trafficCount": "200+",
-      "pubDate": "Wed, 9 Dec 2026 12:50:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-Id8A654yiT00jbMpvL4V-onZdyr6ju0mRn175TN4a-OuVjL_rlq3p0Vjsqk",
-      "pictureSource": "Reuters Connect",
-      "relatedSearch": [
-        {
-          "title": "UEFA Champions league League phase game between teams SK Slovan Bratislava and FC Shakhtar Donetsk",
-          "snippet": "",
-          "url": "https://www.reutersconnect.com/item/uefa-champions-league-league-phase-game-between-teams-sk-slovan-bratislava-and-fc-shakhtar-donetsk/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUlNR09TUDAwMDRMNkpRRA",
-          "source": "Reuters Connect"
-        },
-        {
-          "title": "Shakhtar Donetsk Beats Slovan Bratislava 3-0 Away in Champions League, Moving Up to 28th",
-          "snippet": "",
-          "url": "https://wisevoter.com/world/2026/12/09/shakhtar-donetsk-beats-slovan-bratislava-champions-league",
-          "source": "Wisevoter"
-        },
-        {
-          "title": "Slovan-Shakhtar lineups: Touré backs Camara and Griger up front",
-          "snippet": "",
-          "url": "https://www.tufutbolero.com/en/news/slovan-shakhtar-lineups-toure-backs-camara-and-griger-up-7c51df",
-          "source": "Tu Futbolero"
-        }
-      ],
-      "link": "https://imtaqin.id/"
-    },
-    {
-      "title": "real madrid",
-      "trafficCount": "500+",
-      "pubDate": "Wed, 9 Dec 2026 12:10:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-DTkwe2A-LGLNezTPDM9KsBHVMtv5pdYPqNggXUPAWIv-ug5Of9wReJKdPNg",
-      "pictureSource": "Diario AS",
-      "relatedSearch": [
-        {
-          "title": "Arsenal 2-4 Real Madrid: resumen, goles y resultado",
-          "snippet": "",
-          "url": "https://as.com/futbol/champions/arsenal-real-madrid-hoy-en-directo-partido-de-champions-league-ultima-hora-en-el-emirates-en-vivo-f202612-d/",
-          "source": "Diario AS"
-        },
-        {
-          "title": "De Perogrullo, pero mejor con once",
-          "snippet": "",
-          "url": "https://www.marca.com/futbol/real-madrid/2026/12/09/mejor-once.html",
-          "source": "MARCA"
-        },
-        {
-          "title": "Así quedó la tabla de posiciones de la Champions League tras la sexta jornada",
-          "snippet": "",
-          "url": "https://diez.bo/champions-league/asi-quedo-la-tabla-de-posiciones-de-la-champions-league-tras-la-sexta-jornada_1796857466",
-          "source": "diez.bo"
-        }
-      ],
-      "link": "https://imtaqin.id/"
-    },
-    {
-      "title": "julián gil",
-      "trafficCount": "500+",
-      "pubDate": "Wed, 9 Dec 2026 12:00:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPlqACSLfrRAujjPUGI8s33kp7X4JMNlzm2Mtyt9t-_zWzB4zzlR6em2EXjtY",
-      "pictureSource": "El Nuevo Día",
-      "relatedSearch": [
-        {
-          "title": "Julián Gil desmiente a Marjorie de Sousa con pruebas de su pensión alimentaria a su hijo Matías",
-          "snippet": "",
-          "url": "https://www.elnuevodia.com/entretenimiento/farandula/notas/julian-gil-desmiente-a-marjorie-de-sousa-con-pruebas-de-su-pension-alimentaria-a-su-hijo-matias/",
-          "source": "El Nuevo Día"
-        },
-        {
-          "title": "Julián Gil muestra documentos “para desmentir” las declaraciones de Marjorie de Sousa: “Aquí estoy yo con pruebas. Son casi 10 años de registros”",
-          "snippet": "",
-          "url": "https://peopleenespanol.com/julian-gil-muestra-documentos-pruebas-para-desmentir-declaraciones-marjorie-de-sousa-12359696",
-          "source": "People en Español"
-        },
-        {
-          "title": "¿Julián Gil podría solicitar la PATRIA POTESTAD de su HIJO?",
-          "snippet": "",
-          "url": "https://www.imagentv.com/programas/sale-el-sol/julian-gil-podria-solicitar-patria-potestad-de-hijo",
-          "source": "Imagen Televisión"
-        }
-      ],
-      "link": "https://imtaqin.id/"
-    },
-    {
-      "title": "arsenal vs real madrid",
-      "trafficCount": "2000+",
-      "pubDate": "Wed, 9 Dec 2026 11:30:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgdkLVjjvTUZ926WqwLerMNyVs605Ip85zV_ZOnhFVYugxrtom9l2t9-L2jR8",
-      "pictureSource": "Arsenal.com",
-      "relatedSearch": [
-        {
-          "title": "Listen to live commentary of Arsenal v Real Madrid",
-          "snippet": "",
-          "url": "https://www.arsenal.com/news/live-from-n5-pre-real-madrid-build-up-and-live-commentary-akTCz3E8jxNQ",
-          "source": "Arsenal.com"
-        },
-        {
-          "title": "Kylian Mbappe toys with Ezri Konsa, scores off world-class dribble in Arsenal vs Real Madrid",
-          "snippet": "",
-          "url": "https://www.nbcsports.com/soccer/news/kylian-mbappe-toys-with-ezri-konsa-scores-off-world-class-dribble-in-arsenal-vs-real-madrid",
-          "source": "NBC Sports"
-        },
-        {
-          "title": "Mbappe excels, Premier League falters: Winners and losers of Champions League Matchday 6",
-          "snippet": "",
-          "url": "https://www.usatoday.com/story/sports/soccer/ucl/2026/12/09/uefa-champions-league-winners-losers-real-madrid-mbappe-arsenal-premier-league/93164844007/",
-          "source": "USA Today"
         }
       ],
       "link": "https://imtaqin.id/"
