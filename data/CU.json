@@ -1,39 +1,86 @@
 {
-  "lastUpdate": "2026-12-17 02:51:34",
+  "lastUpdate": "2026-12-17 09:08:47",
   "data": [
     {
-      "title": "tiempo mañana",
-      "trafficCount": "200+",
+      "title": "chatgpt",
+      "trafficCount": "100+",
+      "pubDate": "Wed, 16 Dec 2026 22:50:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyQs9RkGmmHisc6WwmTapQJiIsh0kMTPJNvqkJnX9sFBcTYv8bG_xUDHZl0rY",
+      "pictureSource": "OpenAI",
+      "relatedSearch": [
+        {
+          "title": "Meet Skydive",
+          "snippet": "",
+          "url": "https://openai.com/index/meet-skydive/",
+          "source": "OpenAI"
+        },
+        {
+          "title": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer?",
+          "snippet": "",
+          "url": "https://www.reuters.com/technology/what-is-openais-skydive-how-does-it-let-chatgpt-run-your-computer-2026-12-15/",
+          "source": "Reuters"
+        },
+        {
+          "title": "AI Companies' Fight to Get You Off Your iPhone Is Beginning",
+          "snippet": "",
+          "url": "https://www.businessinsider.com/openai-skydive-iphone-apple-audio-ai-bi-today-newseltter-2026-12",
+          "source": "Business Insider"
+        }
+      ],
+      "link": "https://imtaqin.id/"
+    },
+    {
+      "title": "tiempo de mañana",
+      "trafficCount": "1000+",
       "pubDate": "Wed, 16 Dec 2026 17:40:00 -0800",
-      "picture": "",
-      "pictureSource": "",
-      "relatedSearch": [],
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJGjfjZrumvZJqves1pbaRCuSkMcB6aTjBJoLmHRtnwCMgbI-KH1a9rZzzzDE",
+      "pictureSource": "El Confidencial",
+      "relatedSearch": [
+        {
+          "title": "El tiempo en Castelldefels para hoy: alerta amarilla por lluvias",
+          "snippet": "",
+          "url": "https://www.elconfidencial.com/el-tiempo/2026-12-17/el-tiempo-en-castelldefels-jueves_4486054/",
+          "source": "El Confidencial"
+        },
+        {
+          "title": "Previsión meteorológica en Castelldefels para hoy, miércoles 16 de diciembre: ¿lluvia o sol?",
+          "snippet": "",
+          "url": "https://www.elconfidencial.com/el-tiempo/2026-12-16/el-tiempo-en-castelldefels-miercoles_4485154/",
+          "source": "El Confidencial"
+        },
+        {
+          "title": "AEMET: el tiempo en Castelldefels para mañana, jueves 17 de diciembre, al detalle",
+          "snippet": "",
+          "url": "https://www.elconfidencial.com/el-tiempo/2026-12-16/el-tiempo-en-castelldefels-jueves_4486054/",
+          "source": "El Confidencial"
+        }
+      ],
       "link": "https://imtaqin.id/"
     },
     {
       "title": "tormenta",
-      "trafficCount": "100+",
+      "trafficCount": "200+",
       "pubDate": "Wed, 16 Dec 2026 17:30:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjHr74RWangm8ll0P7S0-YELAYwOdQ8BiLDubNCkjfLQnY8HxDNocRLR0AoRk",
-      "pictureSource": "AgroLatam",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXER30RUCplOmCs4jtPzGVW0-wPld07In_kdWJp1B4tdfqFYz1guUeOeaSacM",
+      "pictureSource": "La Nación",
       "relatedSearch": [
         {
-          "title": "Lluvia y tormentas: dónde se esperan más de 60 mm y temperaturas cercanas a los 40 °C",
+          "title": "El Niño: el verano comenzará con fuertes tormentas, de más de 100 milímetros, y temperaturas de hasta 40°C",
           "snippet": "",
-          "url": "https://www.agrolatam.com/argentina/clima/lluvia-tormentas-pronostico-tiempo-argentina-regiones-agricolas/",
-          "source": "AgroLatam"
+          "url": "https://www.lanacion.com.ar/economia/campo/el-nino-el-verano-comenzara-con-fuertes-tormentas-de-mas-de-100-milimetros-y-temperaturas-de-hasta-nid16122026/",
+          "source": "La Nación"
         },
         {
-          "title": "Está vigente un alerta amarillo por tormenta para Punta Alta y alrededores",
+          "title": "Importantes cambios de tiempo para las próximas 72 horas en Argentina: vuelven las tormentas y se intensifica el calor",
           "snippet": "",
-          "url": "https://www.puntanoticias.com.ar/node/25820",
-          "source": "Punta Noticias"
+          "url": "https://www.meteored.com.ar/noticias/prediccion/importantes-cambios-de-tiempo-proximas-72-horas-argentina-vuelven-tormentas-alerta-intensifica-calor.html",
+          "source": "Meteored Argentina"
         },
         {
-          "title": "Otra vez agua: anuncian más lluvias para nuestra región",
+          "title": "Clima: el verano llega con tormentas intensas, riesgo de heladas en zonas serranas, y temperaturas extremas",
           "snippet": "",
-          "url": "https://oesteba.com.ar/actualidad/otra-vez-agua-anuncian-mas-lluvias-para-nuestra-region/",
-          "source": "OesteBA"
+          "url": "https://www.agrositio.com.ar/noticia/249833-el-verano-llega-con-marcadas-oscilaciones-termicas-acompanadas-por-precipitaciones-en-franjas-alternandose-areas-con-registros-abundantes.html",
+          "source": "Agrositio"
         }
       ],
       "link": "https://imtaqin.id/"
@@ -42,9 +89,15 @@
       "title": "guantánamo",
       "trafficCount": "100+",
       "pubDate": "Wed, 16 Dec 2026 15:30:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGtklAlVh6GqC_9yHjQEuBNj2CllYKh2boXu5NcMUbg_Mk4rcZMoP-uXTtAig",
-      "pictureSource": "The New York Times",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQZaN2ytYbB_GgvCXtn9Tz6NZD1V3Js_ndNGQBpl4gMCsScG7tKI2T_Yhj5qew",
+      "pictureSource": "CBS News",
       "relatedSearch": [
+        {
+          "title": "U.S. planning to send hundreds of troops to Guantanamo Bay to conduct training, officials say",
+          "snippet": "",
+          "url": "https://www.cbsnews.com/news/u-s-troops-guantanamo-bay-training-cuba/",
+          "source": "CBS News"
+        },
         {
           "title": "U.S. Escalates Pressure on Cuban Leadership: Accept Exile or Risk Invasion",
           "snippet": "",
@@ -52,16 +105,10 @@
           "source": "The New York Times"
         },
         {
-          "title": "Sen. Rick Scott backs increased pressure on Cuba as Pentagon plans troop deployment to Guantánamo Bay",
+          "title": "Pentagon declines to deny reports of troop buildup at Guantanamo Bay",
           "snippet": "",
-          "url": "https://www.cbsnews.com/miami/news/sen-rick-scott-backs-increased-pressure-on-cuba-as-pentagon-plans-troop-deployment-to-guantanamo-bay/",
-          "source": "CBS News"
-        },
-        {
-          "title": "U.S. military plans to send troops to Guantanamo Bay as pressure increases on Cuba",
-          "snippet": "",
-          "url": "https://www.nbcnews.com/politics/national-security/us-military-plans-send-troops-guantanamo-bay-pressure-increases-cuba-rcna614743",
-          "source": "NBC News"
+          "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay",
+          "source": "Al Jazeera"
         }
       ],
       "link": "https://imtaqin.id/"
@@ -80,16 +127,16 @@
           "source": "Euronews.com"
         },
         {
-          "title": "When the stars are missing, innovation emerges: how Enrique solved PSG's dilemma with a magic weapon",
+          "title": "21 to 2: PSG's dominance exposes the gap between Europe and Africa and raises questions over Intercontinental Cup fairness",
           "snippet": "",
-          "url": "https://www.goal.com/en/news/when-the-stars-are-missing-innovation-emerges-how-enrique-solved-psg-s-dilemma-with-a-magic-weapon/bltb5b5e38f521d6aa0",
-          "source": "Goal.com"
+          "url": "https://twaslnews1.twaslnews.com/9756591/",
+          "source": "شبكة تواصل الإخبارية"
         },
         {
-          "title": "Festa a Doha! Il PSG festeggia il secondo titolo consecutivo nella Coppa Intercontinentale",
+          "title": "Luis Enrique responds to comparisons with Ancelotti and Guardiola after Intercontinental Cup triumph",
           "snippet": "",
-          "url": "https://onefootball.com/id/video/festa-a-doha-il-psg-festeggia-il-secondo-titolo-consecutivo-nella-coppa-intercontinentale-43974381",
-          "source": "OneFootball"
+          "url": "https://www.goal.com/en/news/luis-enrique-responds-to-comparisons-with-ancelotti-and-guardiola-after-intercontinental-cup-triumph/bltf404ee3d1df58ef3",
+          "source": "Goal.com"
         }
       ],
       "link": "https://imtaqin.id/"
@@ -98,14 +145,14 @@
       "title": "al feiha - al-nassr",
       "trafficCount": "200+",
       "pubDate": "Wed, 16 Dec 2026 09:30:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQ9bTcfih4K4_AVowiluiX0lsCHDI5gdnGs5RMXa3zmTbvZ6k3zxx562bjrnA",
-      "pictureSource": "Sky Sports",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQuxlEJzdltRdkUgjuRFK-i33lAjMybtVbM2dSQkNBTFWbzT3XFrHvtn_e6b18",
+      "pictureSource": "Bolavip US",
       "relatedSearch": [
         {
-          "title": "Cristiano Ronaldo: Al Nassr forward reaches 990 career goals with Saudi Pro League double - or is it 991?",
+          "title": "Cristiano Ronaldo pulls further away from Lionel Messi, needing only nine goals to reach 1,000",
           "snippet": "",
-          "url": "https://www.skysports.com/football/news/13624564/cristiano-ronaldo-al-nassr-forward-reaches-990-career-goals-with-saudi-pro-league-double-or-is-it-991",
-          "source": "Sky Sports"
+          "url": "https://bolavip.com/en/soccer/cristiano-ronaldo-pulls-further-away-from-lionel-messi-needing-only-nine-goals-to-reach-1000",
+          "source": "Bolavip US"
         },
         {
           "title": "Who Won Al Fayha vs Al Nassr?",
@@ -114,10 +161,10 @@
           "source": "Around Prague"
         },
         {
-          "title": "Cristiano Ronaldo accelerates and puts Messi on the ropes in a race that seems to have no end",
+          "title": "🚨 991 goals: CR7 needs fewer than 10 more to reach 1,000",
           "snippet": "",
-          "url": "https://www.marca.com/en/football/2026/12/16/cristiano-ronaldo-accelerates-and-puts-messi-on-the-ropes-in-a-race-that-seems-to-have-no-end.html",
-          "source": "MARCA"
+          "url": "https://onefootball.com/en/news/991-goals-cr7-needs-fewer-than-10-more-to-reach-1000-43973271",
+          "source": "OneFootball"
         }
       ],
       "link": "https://imtaqin.id/"
@@ -126,26 +173,26 @@
       "title": "nicolás maduro",
       "trafficCount": "200+",
       "pubDate": "Wed, 16 Dec 2026 07:30:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9qkxvpaBaY82z9fYS20FlxNgiJa5asgidP2IxTGKnqAMMZCBPr7_YVD22U64",
-      "pictureSource": "DW.com",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTc6hioXNdWA46C0i2nq6ZAA3pvXFAbB6BIfEmTbOPdbsNbFZF3JZ1k3B7GVNc",
+      "pictureSource": "El Nuevo Herald",
       "relatedSearch": [
         {
-          "title": "Alerta en Cuba por amenaza de la CIA",
+          "title": "Audiencia clave para Maduro ante nueva jueza en Nueva York. ¿Qué se espera en la corte?",
           "snippet": "",
-          "url": "https://www.dw.com/es/alerta-en-cuba-por-amenaza-de-la-cia/video-80163233",
-          "source": "DW.com"
+          "url": "https://www.elnuevoherald.com/noticias/estados-unidos/article318598336.html",
+          "source": "El Nuevo Herald"
         },
         {
-          "title": "John Ratcliffe contó la advertencia que trasladó a las autoridades cubanas",
+          "title": "Corte de EE. UU. fija protocolo sobre información clasificada en caso del presidente Nicolás Maduro",
           "snippet": "",
-          "url": "https://www.infobae.com/video/eeuu/john-ratcliffe-conto-la-advertencia-que-traslado-a-las-autoridades-cubanas/aRTvQheX/",
-          "source": "Infobae"
+          "url": "https://www.noticiasbarquisimeto.com/corte-de-ee-uu-fija-protocolo-sobre-informacion-clasificada-en-caso-del-presidente-nicolas-maduro/",
+          "source": "Noticias Barquisimeto"
         },
         {
-          "title": "Rusia, China e Irán en Cuba: ¿Qué hay detrás de la advertencia del director de la CIA?",
+          "title": "La defensa de Maduro y Cilia Flores busca frenar el juicio en Estados Unidos",
           "snippet": "",
-          "url": "https://www.cibercuba.com/noticias/2026-12-09-u207888-e207888-s27061-nid347714-rusia-china-iran-cuba-hay-detras-advertencia",
-          "source": "CiberCuba"
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261217-la-defensa-de-maduro-y-cilia-flores-busca-frenar-el-juicio-en-estados-unidos",
+          "source": "France 24"
         }
       ],
       "link": "https://imtaqin.id/"
@@ -154,26 +201,26 @@
       "title": "clima",
       "trafficCount": "2000+",
       "pubDate": "Wed, 16 Dec 2026 03:20:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSz77czZwBzARE8PyqeysB4moYsZ64hLJVwhYjkBmXiJ13QHi3Cop01jo_46CQ",
-      "pictureSource": "vanguardia.com.mx",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmBVC3mz62BZXoXpux2ZYJvWqeeWzUwojnpLkGfowyQex_xaqVXK3C9JVSpPg",
+      "pictureSource": "Infobae",
       "relatedSearch": [
         {
-          "title": "Se aproxima Gran Masa de Aire Frío a México; junto al Frente Frío 13, azotarán con heladas de -10 grados, lluvias granizadas y fuertes ráfagas de viento de hasta 90 km/h",
+          "title": "Clima: temperatura y probabilidad de lluvia para Valencia este 17 de diciembre",
           "snippet": "",
-          "url": "https://vanguardia.com.mx/informacion/se-aproxima-gran-masa-de-aire-frio-a-mexico-junto-al-frente-frio-13-azotaran-con-heladas-de-10-grados-lluvias-granizadas-y-fuertes-rafagas-de-vien-FH25555707",
-          "source": "vanguardia.com.mx"
+          "url": "https://www.infobae.com/espana/2026/12/17/clima-temperatura-y-probabilidad-de-lluvia-para-valencia-este-17-de-diciembre/",
+          "source": "Infobae"
         },
         {
-          "title": "Nuevo frente frío en México con heladas y lluvias: pronóstico para CDMX y los estados",
+          "title": "La AEMET reduce las máximas y anuncia heladas en la Comunidad Valenciana: «En ligero descenso»",
           "snippet": "",
-          "url": "https://es-us.noticias.yahoo.com/frente-fr%C3%ADo-m%C3%A9xico-heladas-lluvias-180438292.html",
-          "source": "Yahoo"
+          "url": "https://okdiario.com/comunidad-valenciana/aemet-reduce-maximas-anuncia-heladas-comunidad-valenciana-ligero-descenso-21413901",
+          "source": "OkDiario"
         },
         {
-          "title": "México podría enfrentar frío extremo del 22 al 24 de diciembre",
+          "title": "Cielo cubierto y precipitaciones débiles este jueves en la Comunitat",
           "snippet": "",
-          "url": "https://www.sdpnoticias.com/mexico/mexico-podria-enfrentar-frio-extremo-del-22-al-24-de-diciembre/",
-          "source": "sdpnoticias"
+          "url": "https://www.europapress.es/comunitat-valenciana/noticia-cielo-cubierto-precipitaciones-debiles-jueves-comunitat-20261217084538.html",
+          "source": "Europa Press"
         }
       ],
       "link": "https://imtaqin.id/"
@@ -182,54 +229,26 @@
       "title": "tiempo",
       "trafficCount": "1000+",
       "pubDate": "Wed, 16 Dec 2026 03:10:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkvqet8N4utzVHMQAtX-DqnPKFGSAq_pMhzX0HTbl0u0RitL92AxGGP96kSKM",
-      "pictureSource": "Infobae",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdqDhl12p-U9Y6Up7pCQuMxxvvgSg56tZsEjO7bkAvpQjItjRM9nMAluZQLEY",
+      "pictureSource": "OkDiario",
       "relatedSearch": [
         {
-          "title": "Previsión meteorológica del estado del tiempo en Cartagena de Indias para este miércoles 16 de diciembre",
+          "title": "AEMET prevé lluvias, cielos nubosos y fuerte viento en Andalucía",
           "snippet": "",
-          "url": "https://www.infobae.com/colombia/2026/12/16/prevision-meteorologica-del-estado-del-tiempo-en-cartagena-de-indias-para-este-miercoles-16-de-diciembre/",
-          "source": "Infobae"
+          "url": "https://okdiario.com/andalucia/aemet-preve-lluvias-cielos-nubosos-y-fuerte-viento-en-andalucia-21418404",
+          "source": "OkDiario"
         },
         {
-          "title": "Clima en Cartagena para hoy 13 de diciembre: Adiós a la incertidumbre así estará el clima en la arenosa",
+          "title": "Vuelven las precipitaciones a la provincia tras los días soleados",
           "snippet": "",
-          "url": "https://www.infobae.com/colombia/2026/12/13/conoce-el-clima-de-este-13-de-diciembre-en-cartagena-de-indias/",
-          "source": "Infobae"
+          "url": "https://www.diariodesevilla.es/videos/video-vuelven-precipitaciones-provincia-dias-soleados_8_2008756990.html",
+          "source": "Diario de Sevilla"
         },
         {
-          "title": "Conoce el clima de este 15 de diciembre en Cartagena de Indias",
+          "title": "Las anegaciones marcan una madrugada con una treintena de incidencias en Huelva",
           "snippet": "",
-          "url": "https://www.infobae.com/colombia/2026/12/15/conoce-el-clima-de-este-15-de-diciembre-en-cartagena-de-indias/",
-          "source": "Infobae"
-        }
-      ],
-      "link": "https://imtaqin.id/"
-    },
-    {
-      "title": "indulto",
-      "trafficCount": "500+",
-      "pubDate": "Tue, 15 Dec 2026 19:20:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsf_HNM3maIp1PU4LjsuaL-HthMeV9OiFdPS_q0hCIY__RKKqCo3PBHDR71es",
-      "pictureSource": "El Nuevo Herald",
-      "relatedSearch": [
-        {
-          "title": "Varios condenados por motivos políticos en Cuba celebran su libertad tras indulto",
-          "snippet": "",
-          "url": "https://www.elnuevoherald.com/noticias/america-latina/cuba-es/article318596213.html",
-          "source": "El Nuevo Herald"
-        },
-        {
-          "title": "Indulto, maniobra de sobrevivencia",
-          "snippet": "",
-          "url": "https://www.cibercuba.com/noticias/2026-12-16-u208253-e192519-s27068-nid348358-indulto-maniobra-sobrevivencia",
-          "source": "CiberCuba"
-        },
-        {
-          "title": "Mientras libera a algunos presos políticos, el régimen cubano roba y multa a un activista ecologista",
-          "snippet": "",
-          "url": "https://diariodecuba.com/derechos-humanos/1797448628_70293.html",
-          "source": "DIARIO DE CUBA"
+          "url": "https://www.huelvainformacion.es/huelva/oeste-huelva-recibe-lluvias-intensas-20-litros-metro-cuadrado_0_2008759137.html",
+          "source": "Huelva Información"
         }
       ],
       "link": "https://imtaqin.id/"
