@@ -1,284 +1,227 @@
 {
-  "lastUpdate": "2026-12-29 19:14:03",
+  "lastUpdate": "2026-12-30 00:48:31",
   "data": [
     {
-      "title": "тоттенхэм – брайтон",
-      "trafficCount": "2000+",
-      "pubDate": "Tue, 29 Dec 2026 10:40:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCE0mLDRNHs1Xss4XjRxWY224RjurhDfXh68kPJfX1_pHPNuxQQPsGeGPm1gU",
+      "title": "новости сегодня",
+      "trafficCount": "500+",
+      "pubDate": "Tue, 29 Dec 2026 16:10:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOd3UD4tTfZ6ioOWl1Hd4u3EgO8Up56WLCbsY1YrJNLD-w_P7q03GdKCl7gNE",
+      "pictureSource": "Авто Mail",
+      "relatedSearch": [
+        {
+          "title": "МВД назвало три признака поддельного штрафа за парковку",
+          "snippet": "",
+          "url": "https://auto.mail.ru/article/138479-mvd-nazvalo-tri-priznaka-poddelnogo-shtrafa-za-parkovku/",
+          "source": "Авто Mail"
+        },
+        {
+          "title": "О фальшивых штрафах за парковку предупредили воронежцев",
+          "snippet": "",
+          "url": "https://moe-online.ru/news/incidents/1276476",
+          "source": "МОЁ! Online. Все новости Воронежа"
+        },
+        {
+          "title": "В МВД рассказали о рассылке мошенниками поддельных штрафов за парковку",
+          "snippet": "",
+          "url": "https://xn--90aivcdt6dxbc.xn--p1ai/articles/news/v-mvd-rasskazali-o-rassylke-moshennikami-poddelnykh-shtrafov-za-parkovku/",
+          "source": "Объясняем.рф"
+        }
+      ],
+      "link": "https://imtaqin.id/"
+    },
+    {
+      "title": "хоккей",
+      "trafficCount": "1000+",
+      "pubDate": "Tue, 29 Dec 2026 15:40:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-rykEHcX5NZnzIj7hFQMseICZM-QOCivO4VM6NqvbtaOFlsIZ5jCjfIHLJxw",
+      "pictureSource": "Sportbox",
+      "relatedSearch": [
+        {
+          "title": "Сборная США обыграла команду Финляндии в матче МЧМ‑2027",
+          "snippet": "",
+          "url": "https://news.sportbox.ru/Vidy_sporta/Hokkej/world-championship-u20/spbnews_NI2400775_Sbornaja_SShA_obygrala_komandu_Finlandii_v_matche_MChM2027",
+          "source": "Sportbox"
+        },
+        {
+          "title": "Сборная США вырвала победу у Словакии в матче молодежного чемпионата мира",
+          "snippet": "",
+          "url": "https://bookmaker-ratings.ru/news/sbornaya-ssha-vyrvala-pobedu-u-slovakii-v-matche-molodezhnogo-chempionata-mira/",
+          "source": "Рейтинг Букмекеров"
+        },
+        {
+          "title": "Сборная США добыла победу над Финляндией в овертайме матча МЧМ-2027",
+          "snippet": "",
+          "url": "https://sport24.ru/hockey/news-909065-sbornaya-ssha-dobyla-pobedu-nad-finlyandiyey-v-overtayme-mchm-2027",
+          "source": "Sport24.ru"
+        }
+      ],
+      "link": "https://imtaqin.id/"
+    },
+    {
+      "title": "евро-футбол",
+      "trafficCount": "200+",
+      "pubDate": "Tue, 29 Dec 2026 13:20:00 -0800",
+      "picture": "",
+      "pictureSource": "",
+      "relatedSearch": [],
+      "link": "https://imtaqin.id/"
+    },
+    {
+      "title": "everton vs man city",
+      "trafficCount": "100+",
+      "pubDate": "Tue, 29 Dec 2026 13:10:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQi0nYcrCtgCji4w1rlNf57yhPm2dQt7foCZkbdHlFur4ri21-JOAoLEWrbRA",
+      "pictureSource": "The Guardian",
+      "relatedSearch": [
+        {
+          "title": "Manchester City drop Donnarumma then two points at improved Everton",
+          "snippet": "",
+          "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
+          "source": "The Guardian"
+        },
+        {
+          "title": "[Live/fREE]*** EBenfica vs Sporting CP Live Free Today Liga Portugal…",
+          "snippet": "",
+          "url": "https://steady.page/en/livescore/posts/c2085806-7ca3-4fc2-b25a-f0a517e13c5c",
+          "source": "Steady"
+        },
+        {
+          "title": "Gerónimo Rulli: Man City goalkeeper keeps clean sheet on Premier League debut",
+          "snippet": "",
+          "url": "https://jadwallive.com/en/news/23022",
+          "source": "jadwallive.com"
+        }
+      ],
+      "link": "https://imtaqin.id/"
+    },
+    {
+      "title": "чемпионшип",
+      "trafficCount": "200+",
+      "pubDate": "Tue, 29 Dec 2026 12:30:00 -0800",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGRP2tz8X_k7dFQlY1a0gLaTGP5jj3QE83v_NbbMfDWF3_Tzk_nWJfjP2xZdY",
       "pictureSource": "Ставка ТВ",
       "relatedSearch": [
         {
-          "title": "Тоттенхэм — Брайтон: прогноз (кэф 2.24) на 29 декабря 2026",
+          "title": "Прогнозы на матч Бернли - Линкольн Сити 29 декабря 2026",
           "snippet": "",
-          "url": "https://stavka.tv/matches/soccer/29-12-2026-tottenham-hotspur-brighton-hove-albion",
+          "url": "https://stavka.tv/matches/soccer/29-12-2026-burnley-lincoln-city",
           "source": "Ставка ТВ"
         },
         {
-          "title": "Тоттенхэм — Брайтон: прогноз и ставка. Лучшая оборона лиги против буксующей атаки 29.12.2026",
+          "title": "«Бернли» Сатпаева в меньшинстве победил впервые за шесть матчей",
           "snippet": "",
-          "url": "https://bookmaker-ratings.ru/tips/tottenhem-brayton-prognoz-i-stavka-luchshaya-oborona-ligi-protiv-buksuyuschey-ataki/",
-          "source": "Рейтинг Букмекеров"
+          "url": "https://www.sports.kz/news/bernli-satpaeva-v-menshinstve-pobedil-vpervyie-za-shest-matchey",
+          "source": "Sports.kz"
         },
         {
-          "title": "Тоттенхэм Хотспур ― Брайтон: превью",
+          "title": "Пренебрежение и игнор? Почему Сатпаев так и не стал своим за полсезона в \"Бёрнли\"",
           "snippet": "",
-          "url": "https://soccer365.ru/news/28752/",
-          "source": "Soccer365"
+          "url": "https://vesti.kz/england/prenebrejenie-ignor-pochemu-satpaev-i-stal-svoim-polsezona-393199/",
+          "source": "Vesti.kz"
         }
       ],
       "link": "https://imtaqin.id/"
     },
     {
-      "title": "халл сити – лидс",
-      "trafficCount": "1000+",
-      "pubDate": "Tue, 29 Dec 2026 10:40:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS410L8Os9PPfrbeOd1cnrA5_j4LN2T3FhLrwLDPpl6LZwOoOKVboY-_uHl3Nk",
-      "pictureSource": "Рейтинг Букмекеров",
+      "title": "бенфика – спортинг",
+      "trafficCount": "2000+",
+      "pubDate": "Tue, 29 Dec 2026 12:20:00 -0800",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2uc31uKuutE_sbxYsvS78khq8qm3A3b_Vr_4ZbQPVFD_H3W9IIcc4n_jRnv4",
+      "pictureSource": "Матч ТВ",
       "relatedSearch": [
         {
-          "title": "Халл — Лидс: прогноз и ставка. К высокой результативности встреча не располагает 29.12.2026",
+          "title": "«Бенфика» победила «Спортинг» в матче чемпионата Португалии",
           "snippet": "",
-          "url": "https://bookmaker-ratings.ru/tips/hall-lids-prognoz-i-stavka-k-vysokoy-rezultativnosti-vstrecha-ne-raspolagaet/",
+          "url": "https://matchtv.ru/football/matchtvnews_NI2400759_Benfika_pobedila_Sporting_v_matche_chempionata_Portugalii",
+          "source": "Матч ТВ"
+        },
+        {
+          "title": "Бенфика — Спортинг: прогноз и ставки. Предновогоднее дерби будет с огоньком 29.12.2026",
+          "snippet": "",
+          "url": "https://bookmaker-ratings.ru/tips/benfika-sporting-prognoz-i-stavki-prednovogodnee-derbi-budet-s-ogonkom/",
           "source": "Рейтинг Букмекеров"
         },
         {
-          "title": "Халл — Лидс: прогноз (кэф 2.1) на 29 декабря 2026",
+          "title": "Бенфика — Спортинг: прогноз (кэф 2.67) на 29 декабря 2026",
           "snippet": "",
-          "url": "https://stavka.tv/matches/soccer/29-12-2026-hull-city-leeds-united",
+          "url": "https://stavka.tv/matches/soccer/29-12-2026-benfica-lisbon-sporting-lisbon",
           "source": "Ставка ТВ"
-        },
-        {
-          "title": "Халл Сити ― Лидс Юнайтед: превью",
-          "snippet": "",
-          "url": "https://soccer365.ru/news/28755/",
-          "source": "Soccer365"
         }
       ],
       "link": "https://imtaqin.id/"
     },
     {
-      "title": "фигурист",
-      "trafficCount": "1000+",
-      "pubDate": "Tue, 29 Dec 2026 10:40:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROxRh7dXszZhJ6q4mTyab2bHFQunPb9KpjQe_azeWiF6wtjvfRlzQkiNrco90",
-      "pictureSource": "Sport24.ru",
+      "title": "радар бпла",
+      "trafficCount": "2000+",
+      "pubDate": "Tue, 29 Dec 2026 12:20:00 -0800",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZcPdHXXSTIqLUF4I-gzII0iAV97FLhnCRaXYPf749AsnyPjxofYvfF44GOBk",
+      "pictureSource": "Euronews.com",
       "relatedSearch": [
         {
-          "title": "Плющенко-младший выбрал лучших фигуристов 2026 года",
+          "title": "Видео. Финляндия купит радар против дронов после прилёта российской ракеты",
           "snippet": "",
-          "url": "https://sport24.ru/figureskating/news-909013-plyushchenko-mladshiy-vybral-luchshikh-figuristov-2026-goda",
-          "source": "Sport24.ru"
+          "url": "https://ru.euronews.com/video/2026/12/29/ru-finland-to-buy-80mn-anti-drone-radar-after-russian-missile-strays-across-border",
+          "source": "Euronews.com"
         },
         {
-          "title": "Александр Плющенко назвал Лазарева и Малинина лучшими фигуристами года",
+          "title": "Финляндия потратит 80 млн евро на радары против дронов после инцидентов с российской авиацией",
           "snippet": "",
-          "url": "https://metaratings.ru/news/aleksandr-plyushchenko-nazval-lazareva-i-malinina-luchshimi-figuristami-goda-29410-685423/",
-          "source": "Metaratings"
+          "url": "https://www.dw.com/ru/finlandia-zakupit-radary-dla-borby-s-dronami-na-80-mln-evro/a-80312044",
+          "source": "DW.com"
         },
         {
-          "title": "Плющенко-младший назвал лучшего фигуриста года",
+          "title": "Финляндия закупит систему для борьбы с дронами за €80 млн у нидерландской Robin Radar",
           "snippet": "",
-          "url": "https://www.sport.ru/figurnoe_katanie/plyuschenko-mladshiy-nazval-luchshego-figurista-goda/article667430/",
-          "source": "Sport.ru"
+          "url": "https://theins.ru/news/301184",
+          "source": "The Insider"
         }
       ],
       "link": "https://imtaqin.id/"
     },
     {
-      "title": "тв-21",
+      "title": "график выхода серий гарри поттера",
+      "trafficCount": "100+",
+      "pubDate": "Tue, 29 Dec 2026 12:00:00 -0800",
+      "picture": "",
+      "pictureSource": "",
+      "relatedSearch": [],
+      "link": "https://imtaqin.id/"
+    },
+    {
+      "title": "перемирие на новый год",
       "trafficCount": "200+",
-      "pubDate": "Tue, 29 Dec 2026 10:30:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsviYK308YJW6YfiQPkte_ZintTyzs42S8I8Rjw_cNSRJMtn-X6RoSjTjlkVQ",
-      "pictureSource": "Президент России",
+      "pubDate": "Tue, 29 Dec 2026 11:50:00 -0800",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTSL2jSztKgOAf6B8HblV7EMRPg2dPBrGvn8A71WDSKKq7jbAUsmYEA5axrvDE",
+      "pictureSource": "Ведомости",
       "relatedSearch": [
         {
-          "title": "Встреча с Семёном Машкауцаном",
+          "title": "Трамп призвал соблюдать прекращение огня на Украине и пожелал мира",
           "snippet": "",
-          "url": "http://kremlin.ru/events/president/news/81681",
-          "source": "Президент России"
-        },
-        {
-          "title": "Руденя представит врио губернатора Мурманской области 28 декабря",
-          "snippet": "",
-          "url": "https://www.vedomosti.ru/politics/news/2026/12/28/1424400-gubernatora-murmanskoi",
+          "url": "https://www.vedomosti.ru/politics/news/2026/12/29/1424953-tramp-prizval",
           "source": "Ведомости"
         },
         {
-          "title": "Что полпред Президента пожелал новому губернатору Мурманской области",
+          "title": "Трамп ожидает, что Россия и Украина будут соблюдать перемирие на Новый год",
           "snippet": "",
-          "url": "https://severpost.ru/read/217926/",
-          "source": "СеверПост.ru"
+          "url": "https://www.interfax.ru/world/1139644",
+          "source": "Интерфакс"
+        },
+        {
+          "title": "Дмитриев раскрыл последствия диалога Путина и Трампа",
+          "snippet": "",
+          "url": "https://news.ru/russia/dmitriev-raskryl-posledstviya-dialoga-putina-i-trampa",
+          "source": "NEWS.ru"
         }
       ],
       "link": "https://imtaqin.id/"
     },
     {
-      "title": "арктическое вторжение",
-      "trafficCount": "100+",
-      "pubDate": "Tue, 29 Dec 2026 10:30:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-EcXmLh70-2ZmOYsIRHy2U1gl_deXVdrRs-ovlkSswWbWQrnzMmZBh375x4I",
-      "pictureSource": "Агентство городских новостей «Москва»",
-      "relatedSearch": [
-        {
-          "title": "Сильные морозы, метели и сугробы до 30 см ожидают москвичей в феврале",
-          "snippet": "",
-          "url": "https://www.mskagency.ru/materials/3581013",
-          "source": "Агентство городских новостей «Москва»"
-        },
-        {
-          "title": "Морозы ударят уже в январе? Позднякова — о погоде в Москве",
-          "snippet": "",
-          "url": "https://pogoda.mail.ru/news/73657493/",
-          "source": "Погода Mail"
-        },
-        {
-          "title": "Синоптики обещают мягкий январь и студеный февраль",
-          "snippet": "",
-          "url": "https://newsvo.ru/obshchestvo/7565731-sinoptiki-obeshchayut-myagkiy-yanvar-i-studenyy-fevral",
-          "source": "NewsVO"
-        }
-      ],
-      "link": "https://imtaqin.id/"
-    },
-    {
-      "title": "кристиан рамирес",
-      "trafficCount": "1000+",
-      "pubDate": "Tue, 29 Dec 2026 10:20:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTY-H7CHdgfyglKYpGkh_A1lhzpHtFyNWBkB6SU3otcYFFMxaqb3a2DHo9fOXc",
-      "pictureSource": "Спорт день за днем",
-      "relatedSearch": [
-        {
-          "title": "Вера покидает «Локомотив»",
-          "snippet": "",
-          "url": "https://www.sportsdaily.ru/news/vera-pokidaet-lokomotiv-1/",
-          "source": "Спорт день за днем"
-        },
-        {
-          "title": "\"Локомотив\" расторг контракты с двумя легионерами - источник",
-          "snippet": "",
-          "url": "https://www.rusfootball.info/rpl_liga/1146817235-lokomotiv-rastorg-kontrakt-s-dvumya-legionerami-istochnik.html",
-          "source": "Футбол России"
-        },
-        {
-          "title": "Лукас Вера расторг контракт с «Локомотивом»",
-          "snippet": "",
-          "url": "https://sport24.ru/football/news-909014-lukas-vera-rastorg-kontrakt-s-lokomotivom",
-          "source": "Sport24.ru"
-        }
-      ],
-      "link": "https://imtaqin.id/"
-    },
-    {
-      "title": "магомед исмаилов",
+      "title": "украинцы",
       "trafficCount": "500+",
-      "pubDate": "Tue, 29 Dec 2026 10:20:00 -0800",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUzbz4L_vaEt9RW4TOdm9OVO4ja1U9iHLNL3Q-qSdiWzMU-InHTFc25G2Lei8",
-      "pictureSource": "https://www.championat.ru/",
-      "relatedSearch": [
-        {
-          "title": "Камил Гаджиев отреагировал на завоевание Шлеменко титула ACA в 42 года",
-          "snippet": "",
-          "url": "https://www.championat.ru/boxing/news-6757448-kamil-gadzhiev-otreagiroval-na-zavoevanie-shlemenko-titula-aca-v-42-goda.html",
-          "source": "https://www.championat.ru/"
-        },
-        {
-          "title": "Исмаилов: такое ощущение, что в Шлеменко копится куча желчи, которую он выплескивает после побед",
-          "snippet": "",
-          "url": "https://mma.metaratings.ru/news/ismailov-takoe-oshushenie-chto-v-shlemenko-kopitsya-kucha-zhelchi-kotoruyu-on-vypleskivaet-posle-pobed-685238/",
-          "source": "Meta MMA"
-        },
-        {
-          "title": "БЕЛАЗ в ВОСТОРГЕ от ШЛЕМЕНКО: «ИДЕАЛЬНАЯ РАБОТА» / МИР со ШТЫРКОВЫМ, Вартанян, UFC / ИТОГИ ГОДА",
-          "snippet": "",
-          "url": "https://sport24.ru/mma/video-908695-belaz-v-vostorge-ot-shlemenko-idealnaya-rabota-mir-so-shtyrkovym-vartanyan-ufc-itogi-goda",
-          "source": "Sport24.ru"
-        }
-      ],
-      "link": "https://imtaqin.id/"
-    },
-    {
-      "title": "страховая пенсия",
-      "trafficCount": "1000+",
-      "pubDate": "Tue, 29 Dec 2026 10:20:00 -0800",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQA3MQskmIzr_3xHG7MpJbPbCoL5yPnHsfd-LMlEA6FRKxjjxmBbnrdBIeo63E",
-      "pictureSource": "inkazan.ru",
-      "relatedSearch": [
-        {
-          "title": "Индексация пенсий в 2027 году: кому, когда и на сколько увеличат выплаты — Новости Казани и Татарстана",
-          "snippet": "",
-          "url": "https://inkazan.ru/news/2026-12-29/indeksatsiya-pensiy-v-2027-godu-komu-kogda-i-na-skolko-uvelichat-vyplaty-5770773",
-          "source": "inkazan.ru"
-        },
-        {
-          "title": "Пенсии в Нижнем Новгороде повысят в феврале и апреле",
-          "snippet": "",
-          "url": "https://www.opennov.ru/articles/obshchestvo/pensii-v-nizhnem-novgorode-povysyat-v-fevrale-i-aprele.html",
-          "source": "Открытый Нижний"
-        },
-        {
-          "title": "ЦБ заставил МФО вернуть деньги клиентам, какой будет социальная пенсия в 2027 году. Главное за день",
-          "snippet": "",
-          "url": "https://www.banki.ru/news/lenta/?id=11030340",
-          "source": "Банки.ру"
-        }
-      ],
-      "link": "https://imtaqin.id/"
-    },
-    {
-      "title": "евгений петросян",
-      "trafficCount": "100+",
-      "pubDate": "Tue, 29 Dec 2026 10:20:00 -0800",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQezx_Sc8aBEFyh9h0lkMgFnX9uOBaPX4GrPN1bUyJtNwsceyfs4ZTFJS4rv6k",
-      "pictureSource": "ТВ Mail",
-      "relatedSearch": [
-        {
-          "title": "Татьяна Брухунова показала детей на Кремлевской елке: как Ваган и Матильда поздравили Деда Мороза",
-          "snippet": "",
-          "url": "https://tv.mail.ru/news/149553-zhena-petrosyana-pokazala-kak-6-letnij-syn-rasskazyvaet-stih-dedu-morozu/",
-          "source": "ТВ Mail"
-        },
-        {
-          "title": "Жена Петросяна привела их детей на Кремлевскую елку",
-          "snippet": "",
-          "url": "https://www.gazeta.press/family/news/2026/12/29/30069181.shtml",
-          "source": "https://www.gazeta.press/"
-        },
-        {
-          "title": "Жена Евгения Петросяна посетила Кремлевскую елку с детьми",
-          "snippet": "",
-          "url": "https://lady.mail.ru/article/608240-zhena-evgeniya-petrosyana-posetila-kremlevskuyu-elku-s-detmi/",
-          "source": "Леди Mail"
-        }
-      ],
-      "link": "https://imtaqin.id/"
-    },
-    {
-      "title": "наташа королёва",
-      "trafficCount": "500+",
-      "pubDate": "Tue, 29 Dec 2026 10:10:00 -0800",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTk19I5hB7msA4OIcuPPiZQSbw2kWk4Yxn2yasDwmRmgaHp6WDHh3SJ653vkL4",
-      "pictureSource": "muz-tv.ru",
-      "relatedSearch": [
-        {
-          "title": "Наташа Королева пошутила про располневшую невестку: «Надо на препаратик уже садиться»",
-          "snippet": "",
-          "url": "https://muz-tv.ru/news/natasha-koroleva-poshutila-pro-raspolnevshuyu-nevestku-nado-na-preparatik-uzhe-saditsya/",
-          "source": "muz-tv.ru"
-        },
-        {
-          "title": "Как Наташа Королева отреагировала на слухи о беременности жены Архипа Глушко",
-          "snippet": "",
-          "url": "https://tv.mail.ru/news/149416-korolyova-prokommentirovala-sluhi-o-beremennosti-nevestki-horosho-pitaetsya/",
-          "source": "ТВ Mail"
-        },
-        {
-          "title": "Бриллианты, изумруды и сапфиры: невестка Наташи Королёвой оказалась миллионершей",
-          "snippet": "",
-          "url": "https://www.gazetametro.ru/articles/koltso-za-million-rabotavshaja-v-striptize-nevestka-korolevoj-opisala-svoi-sokrovischa-23-12-2026",
-          "source": "Газета Metro Москва"
-        }
-      ],
+      "pubDate": "Tue, 29 Dec 2026 11:40:00 -0800",
+      "picture": "",
+      "pictureSource": "",
+      "relatedSearch": [],
       "link": "https://imtaqin.id/"
     }
   ]
